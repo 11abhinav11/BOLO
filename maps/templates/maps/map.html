@@ -1,0 +1,14 @@
+<div
+    class="location-map"
+    data-location-map
+    data-marker-url="{{ marker_url }}"
+    data-radius-km="{{ radius_km }}"
+>
+    <p class="location-map__status" data-map-status role="status" aria-live="polite">
+        Share your location to see vendor pins within {{ radius_km }} km.
+    </p>
+    <button class="location-map__button" type="button" data-map-action>
+        Use my location
+    </button>
+    <div class="location-map__canvas" data-map-canvas hidden aria-label="Map showing nearby vendor locations"></div>
+</div>
