@@ -9,6 +9,10 @@ class DiscoveryViewTests(TestCase):
         response = self.client.get(reverse('discovery:index'))
 
         self.assertEqual(response.status_code, 200)
+        self.assertEqual(
+            response.headers['Referrer-Policy'],
+            'strict-origin-when-cross-origin',
+        )
         self.assertContains(response, 'data-location-map')
         self.assertContains(response, 'data-radius-km="5"')
         self.assertContains(response, 'Use my location')
