@@ -24,4 +24,5 @@ urlpatterns = [
     path('', login_view, name='login'),
     path('vendors/register/', vendor_registration_view, name='vendor-register'),
     path('discover/', include('discovery.urls')),
+    path('api/', include('vendors.urls')),
 ]
